@@ -71,12 +71,12 @@ Namun, jika Anda ingin memulai dengan cepat dan tidak memerlukan fitur-fitur khu
 # Perusahaan yang Menggunakan React Native
 Banyak perusahaan teknologi dan non-teknologi yang menggunakan React Native untuk mengembangkan aplikasi mobile mereka. Penggunaan React Native terus berkembang karena memungkinkan pengembang untuk berbagi kode antara platform, sehingga menghemat waktu dan sumber daya dalam pengembangan aplikasi. Beberapa perusahaan besar yang menggunakan React Native antara lain:
 
-### 1. Facebook
+**1. Facebook**
 
-### 2. Instagram
+**2. Instagram**
 
-### 3. Airbnb
+**3. Airbnb**
 
-### 4. Tesla
+**4. Tesla**
 
-### 5. Discord
+**5. Discord**
